@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!-- Ctrl + Shift + / to Comment the line-->
+<!--Suite is collection of test>
+Each test has classes
+Each classes has many class-->
+
+<suite name="DataDrivenSuite">
+	<test name ="DataDrivenTest">
+		<classes>
+			<class name="loginTestCases.UserNameAndPasswordCorrect"/>
+			<class name="loginTestCases.UserNameAndPasswordInCorrect"/>
+		</classes>
+	</test>
+</suite>

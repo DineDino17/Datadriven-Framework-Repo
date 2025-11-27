@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--If multiple parameters with same value then the last values will be taken-->
+<!--If multiple test were used then it runs from the last test-->
+<suite name="ParametersAdvanceSuite">
+
+	<test name="ParametersTest">
+	<parameter name="userID" value="userTest"></parameter>
+	<parameter name="password" value="416181"></parameter>
+	<parameter name="credentials" value="Incorrect"></parameter>
+		<classes>
+			<class name="testNGBasics.ParameterizationAdv">
+			</class>
+		</classes>
+	</test>
+	
+	<test name="ParametersTestAdv">
+	<parameter name="userID" value="Admin"></parameter>
+	<parameter name="password" value="admin123"></parameter>
+	<parameter name="credentials" value="Correct"></parameter>
+		<classes>
+			<class name="testNGBasics.ParameterizationAdv">
+			</class>
+		</classes>
+	</test>
+	
+</suite>

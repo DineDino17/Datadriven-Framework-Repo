@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--If parallel="methods" then it'll run the methods in parallel browsers-->
+<!--If thread count = "5" then it means that maximum of 5 browsers open at a time-->
+<suite name="ParametersSuite" verbose="2" parallel="methods" thread-count="2">
+<listeners>
+	<listener class-name="testNGBasics.JListenersTestNG"></listener>
+</listeners>
+	<parameter name="userID" value="Admin"></parameter>
+	<parameter name="password" value="admin123"></parameter>
+	
+	<test name="ParametersTest">
+		<classes>
+			<class name="testNGBasics.HParallelTest">
+			</class>
+		</classes>
+	</test>
+</suite>

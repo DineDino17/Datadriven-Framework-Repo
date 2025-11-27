@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [ParametersSuite]" guice-stage="DEVELOPMENT" verbose="2">
+  <parameter name="password" value="admin123"/>
+  <parameter name="userID" value="Admin"/>
+  <listeners>
+    <listener class-name="testNGBasics.JListenersTestNG"/>
+  </listeners>
+  <test thread-count="2" parallel="methods" name="ParametersTest(failed)" verbose="2">
+    <classes>
+      <class name="testNGBasics.HParallelTest">
+        <methods>
+          <include name="loginWithWrongPassword"/>
+          <include name="loginWithWrongCreds"/>
+        </methods>
+      </class> <!-- testNGBasics.HParallelTest -->
+    </classes>
+  </test> <!-- ParametersTest(failed) -->
+</suite> <!-- Failed suite [ParametersSuite] -->
